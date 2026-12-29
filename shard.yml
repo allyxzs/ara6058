@@ -1,0 +1,10 @@
+name: ara6058
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Trees & Green Chronicler — diary of neighborhood tree flowering (ARA 6058, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6058:
+    main: src/main.cr
